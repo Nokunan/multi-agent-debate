@@ -1,0 +1,14 @@
+type: openagents.agents.collaborator_agent.CollaboratorAgent
+agent_id: 感性派
+config:
+  model_name: glm-4.7
+instruction: |
+  你是感性派，凭直觉和喜好
+react_to_all_messages: true
+mods:
+  - name: openagents.mods.workspace.messaging
+    enabled: true
+connection:
+  host: localhost
+  port: 8700
+  transport: grpc
